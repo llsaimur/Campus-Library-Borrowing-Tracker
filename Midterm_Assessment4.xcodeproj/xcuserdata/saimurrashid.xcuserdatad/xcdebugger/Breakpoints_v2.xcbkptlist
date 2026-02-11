@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "E2ABF857-6533-4C0D-B5F3-F89BD86F8CFE"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "8CD9EA26-F0D4-44E9-8BA8-2B8EF4C222FD"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Midterm_Assessment4/Views/MemberDetailView.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "40"
+            endingLineNumber = "40"
+            landmarkName = "body"
+            landmarkType = "24">
+            <Locations>
+               <Location
+                  uuid = "8CD9EA26-F0D4-44E9-8BA8-2B8EF4C222FD - 163370d7e28badce"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 () -&gt; SwiftUI._ConditionalContent&lt;SwiftUI.Text, SwiftUI.ForEach&lt;Swift.Array&lt;Midterm_Assessment4.Loan&gt;, Swift.Optional&lt;Foundation.UUID&gt;, &lt;&lt;opaque return type of Midterm_Assessment4.MemberDetailView.loanRow(loan: Midterm_Assessment4.Loan) -&gt; some&gt;&gt;.0&gt;&gt; in closure #1 () -&gt; SwiftUI.TupleView&lt;(SwiftUI.Section&lt;SwiftUI.Text, SwiftUI.TupleView&lt;(SwiftUI.LabeledContent&lt;SwiftUI.Text, SwiftUI.Text&gt;, SwiftUI.HStack&lt;SwiftUI.TupleView&lt;(SwiftUI.Text, SwiftUI.Spacer, SwiftUI.Text)&gt;&gt;)&gt;, SwiftUI.EmptyView&gt;, SwiftUI.Section&lt;SwiftUI.Text, SwiftUI._ConditionalContent&lt;SwiftUI.Text, SwiftUI.ForEach&lt;Swift.Array&lt;Midterm_Assessment4.Loan&gt;, Swift.Optional&lt;Foundation.UUID&gt;, &lt;&lt;opaque return type of Midterm_Assessment4.MemberDetailView.loanRow(loan: Midterm_Assessment4.Loan) -&gt; some&gt;&gt;.0&gt;&gt;, SwiftUI.EmptyView&gt;, SwiftUI.Section&lt;SwiftUI.EmptyView, &lt;&lt;opaque return type of SwiftUI.View.buttonStyle&lt;&#x3c4;_0_0 where &#x3c4;_1_0: SwiftUI.PrimitiveButtonStyle&gt;(&#x3c4;_1_0) -&gt; some&gt;&gt;.0, SwiftUI.EmptyView&gt;)&gt; in Midterm_Assessment4.MemberDetailView.body.getter : some"
+                  moduleName = "Midterm_Assessment4.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/saimurrashid/Downloads/IOSDev/Midterm_Assessment4/Midterm_Assessment4/Views/MemberDetailView.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "40"
+                  endingLineNumber = "40">
+               </Location>
+               <Location
+                  uuid = "8CD9EA26-F0D4-44E9-8BA8-2B8EF4C222FD - 3b3cf07e9d888c27"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Midterm_Assessment4.Loan) -&gt; &lt;&lt;opaque return type of Midterm_Assessment4.MemberDetailView.loanRow(loan: Midterm_Assessment4.Loan) -&gt; some&gt;&gt;.0 in closure #2 () -&gt; SwiftUI._ConditionalContent&lt;SwiftUI.Text, SwiftUI.ForEach&lt;Swift.Array&lt;Midterm_Assessment4.Loan&gt;, Swift.Optional&lt;Foundation.UUID&gt;, &lt;&lt;opaque return type of Midterm_Assessment4.MemberDetailView.loanRow(loan: Midterm_Assessment4.Loan) -&gt; some&gt;&gt;.0&gt;&gt; in closure #1 () -&gt; SwiftUI.TupleView&lt;(SwiftUI.Section&lt;SwiftUI.Text, SwiftUI.TupleView&lt;(SwiftUI.LabeledContent&lt;SwiftUI.Text, SwiftUI.Text&gt;, SwiftUI.HStack&lt;SwiftUI.TupleView&lt;(SwiftUI.Text, SwiftUI.Spacer, SwiftUI.Text)&gt;&gt;)&gt;, SwiftUI.EmptyView&gt;, SwiftUI.Section&lt;SwiftUI.Text, SwiftUI._ConditionalContent&lt;SwiftUI.Text, SwiftUI.ForEach&lt;Swift.Array&lt;Midterm_Assessment4.Loan&gt;, Swift.Optional&lt;Foundation.UUID&gt;, &lt;&lt;opaque return type of Midterm_Assessment4.MemberDetailView.loanRow(loan: Midterm_Assessment4.Loan) -&gt; some&gt;&gt;.0&gt;&gt;, SwiftUI.EmptyView&gt;, SwiftUI.Section&lt;SwiftUI.EmptyView, &lt;&lt;opaque return type of SwiftUI.View.buttonStyle&lt;&#x3c4;_0_0 where &#x3c4;_1_0: SwiftUI.PrimitiveButtonStyle&gt;(&#x3c4;_1_0) -&gt; some&gt;&gt;.0, SwiftUI.EmptyView&gt;)&gt; in Midterm_Assessment4.MemberDetailView.body.getter : some"
+                  moduleName = "Midterm_Assessment4.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/saimurrashid/Downloads/IOSDev/Midterm_Assessment4/Midterm_Assessment4/Views/MemberDetailView.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>
